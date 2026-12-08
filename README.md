@@ -121,7 +121,7 @@ command use in vs code terminal
 ![error1](error1.png)
 **Method1.**
 ```
-gir fetch origin main:tmp    
+git fetch origin main:tmp    
 git add .     
 git push origin main
 ```
